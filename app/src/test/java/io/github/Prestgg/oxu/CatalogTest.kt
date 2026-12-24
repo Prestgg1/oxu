@@ -52,4 +52,20 @@ class CatalogTest {
         assertEquals(3, c.getValue("ja")[1].files.size)
         assertTrue("xx" !in c)
     }
+
+    @Test
+    fun indonesianHasBothDirectionsInLiveCatalogShape() {
+        // Mirrors the live Mozilla catalog: id<->en v1.0 (model+vocab, no filter),
+        // plus a 1.0a1 alpha that must be skipped.
+        val c = OfflineModels.parseCatalog(catalog(
+            *pair("id", "en", "1.0"), *pair("id", "en", "1.0a1"),
+            *pair("en", "id", "1.0"),
+        ))
+        val id = c.getValue("id")
+        assertEquals(2, id.size)
+        assertEquals("id" to "en", id[0].from to id[0].to)
+        assertEquals("en" to "id", id[1].from to id[1].to)
+        assertEquals("1.0", id[0].version)
+        assertEquals("1.0", id[1].version)
+    }
 }
