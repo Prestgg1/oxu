@@ -23,6 +23,7 @@ object Langs {
         Lang("ar", "Arabic"),
         Lang("fa", "Persian"),
         Lang("hi", "Hindi"),
+        Lang("id", "Indonesian"),
         Lang("ja", "Japanese"),
         Lang("ko", "Korean"),
         Lang("zh-CN", "Chinese")

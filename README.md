@@ -21,7 +21,7 @@ translates correctly. It can be changed in Settings or straight from the transla
   text, without menus, ads or pictures; read pages stay available offline
 - Text shared from any app opens straight in the reader
 - Long-press to select text, then one tap to translate
-- 21 target languages, adjustable text size, dark theme
+- 22 target languages, adjustable text size, dark theme
 - Recent files with the last page you were on
 - Opens documents from the file manager or by sharing them into Oxu
 - Three translation backends:
